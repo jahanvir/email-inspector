@@ -3,7 +3,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/email-inspector.svg)](https://pypi.org/project/email-inspector/)
 [![Python versions](https://img.shields.io/pypi/pyversions/email-inspector.svg)](https://pypi.org/project/email-inspector/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://github.com/jahanviraycha/email-inspector/actions/workflows/python-package.yml/badge.svg)](https://github.com/jahanvir/email-inspector/actions)
+[![Tests](https://github.com/jahanvir/email-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/jahanvir/email-inspector/actions/workflows/ci.yml)
 
 **Detect free/public email provider domains (like Gmail, Yahoo, Outlook, etc.)**
 
@@ -15,7 +15,7 @@
 
 ```bash
 pip install email-inspector
-````
+```
 
 ---
 
